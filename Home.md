@@ -1,0 +1,9 @@
+Welcome to the Shashi-Vishnu---Mohanapriya wiki!
+# 
+#include<stdio.h>
+int main(){
+	int default = 5, a = 3;
+	if(a > 2)
+	printf("%d",default);	
+	return 0;
+}
