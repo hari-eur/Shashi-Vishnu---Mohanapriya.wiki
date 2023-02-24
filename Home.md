@@ -1,5 +1,5 @@
 Welcome to the Shashi-Vishnu---Mohanapriya wiki!
-# 
+ 
 #include<stdio.h>
 int main(){
 	int default = 5, a = 3;
@@ -7,3 +7,18 @@ int main(){
 	printf("%d",default);	
 	return 0;
 }
+
+
+#include<stdio.h>
+int main()
+{
+	int class;
+	int public = 5;
+	int private = 10;
+	int protected = 15;
+	class = public + private + protected;
+	printf("%d",class);
+	return 0;
+}
+
+
